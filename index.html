@@ -36,23 +36,25 @@ svg{display:block;width:100%;height:100%;overflow:visible;pointer-events:none}
 #disc{position:absolute;right:-12vmin;top:-12vmin;width:44vmin;height:44vmin;border-radius:50%;background:var(--sun)}
 #home button{position:relative;flex:1;width:100%;text-align:left}
 #home .edge{position:absolute;left:0;top:-3vh;width:100%;height:calc(100% + 3.5vh)}
-#home b{position:absolute;left:24px;bottom:max(3.2vh,10px);font-size:clamp(20px,min(6.8vw,3.4vh),34px);line-height:1.15;font-weight:900;color:#fff}
-@media (max-height:500px){#home br{display:none}#home h1{padding:14px 24px 22px;font-size:30px}#home b{font-size:21px}}
-#home i{position:absolute;width:min(26vw,11.5vh);height:min(26vw,11.5vh)}
+#home b{position:absolute;left:24px;bottom:max(3.2vh,10px);font-size:clamp(20px,min(6.4vw,3vh),34px);line-height:1.15;font-weight:900;color:#fff}
+@media (max-height:500px){#home br{display:none}#home h1{padding:14px 24px 22px;font-size:30px}#home b{font-size:19px}}
+#home i{position:absolute;width:min(24vw,9.8vh);height:min(24vw,9.8vh)}
 </style>
 <main id="home" class="view">
   <div id="disc"></div>
   <h1>いおちゃんの<br>あそびば</h1>
   <button id="go-catch"><svg class="edge" viewBox="0 0 100 100" preserveAspectRatio="none"><path fill="#23a39d" d="M0 6Q12 16 25 6T50 6T75 6T100 6V100H0Z"/></svg>
-    <i data-s="dash" style="right:6%;bottom:22%"></i><i data-s="fishB" style="right:calc(10% + min(26vw,11.5vh));bottom:32%;width:min(18vw,8.5vh);height:min(18vw,8.5vh)"></i><b>おさかな<br>キャッチ</b></button>
+    <i data-s="dash" style="right:6%;bottom:22%"></i><i data-s="fishB" style="right:calc(10% + min(24vw,9.8vh));bottom:32%;width:min(16vw,7.4vh);height:min(16vw,7.4vh)"></i><b>おさかな<br>キャッチ</b></button>
   <button id="go-puzzle"><svg class="edge" viewBox="0 0 100 100" preserveAspectRatio="none"><path fill="#ff8d75" d="M0 8C30 18 62 2 100 12V100H0Z"/></svg>
-    <i data-s="chick" style="right:6%;bottom:24%"></i><i data-s="cat" class="sil" style="right:calc(8% + min(26vw,11.5vh));bottom:24%"></i><b>かたち<br>あわせ</b></button>
+    <i data-s="chick" style="right:6%;bottom:24%"></i><i data-s="cat" class="sil" style="right:calc(8% + min(24vw,9.8vh));bottom:24%"></i><b>かたち<br>あわせ</b></button>
   <button id="go-jig"><svg class="edge" viewBox="0 0 100 100" preserveAspectRatio="none"><path fill="#3d4a8c" d="M0 14C26 2 60 18 100 6V100H0Z"/></svg>
-    <i id="jicon1" style="right:6%;bottom:24%"></i><i id="jicon2" style="right:calc(8% + min(26vw,11.5vh));bottom:24%;rotate:-9deg"></i><b>ジグソー<br>パズル</b></button>
+    <i id="jicon1" style="right:6%;bottom:24%"></i><i id="jicon2" style="right:calc(8% + min(24vw,9.8vh));bottom:24%;rotate:-9deg"></i><b>ジグソー<br>パズル</b></button>
   <button id="go-maze"><svg class="edge" viewBox="0 0 100 100" preserveAspectRatio="none"><path fill="#ffdc7c" d="M0 10C22 22 48 0 72 8S94 16 100 10V100H0Z"/></svg>
-    <i data-s="hen" style="right:6%;bottom:20%"></i><i data-s="chick" style="right:calc(12% + min(26vw,11.5vh));bottom:20%;width:min(18vw,8.5vh);height:min(18vw,8.5vh)"></i><b style="color:var(--ink)">めいろ</b></button>
+    <i data-s="hen" style="right:6%;bottom:20%"></i><i data-s="chick" style="right:calc(12% + min(24vw,9.8vh));bottom:20%;width:min(16vw,7.4vh);height:min(16vw,7.4vh)"></i><b style="color:var(--ink)">めいろ</b></button>
   <button id="go-plug"><svg class="edge" viewBox="0 0 100 100" preserveAspectRatio="none"><path fill="#7a5bd1" d="M0 12C28 0 58 20 100 6V100H0Z"/></svg>
-    <i id="picon1" style="right:6%;bottom:18%"></i><i id="picon2" style="right:calc(10% + min(26vw,11.5vh));bottom:22%;width:min(18vw,8.5vh);height:min(18vw,8.5vh)"></i><b>コンセント</b></button>
+    <i id="picon1" style="right:6%;bottom:18%"></i><i id="picon2" style="right:calc(10% + min(24vw,9.8vh));bottom:22%;width:min(16vw,7.4vh);height:min(16vw,7.4vh)"></i><b>コンセント</b></button>
+  <button id="go-car"><svg class="edge" viewBox="0 0 100 100" preserveAspectRatio="none"><path fill="#4fae6b" d="M0 8C30 18 64 0 100 10V100H0Z"/></svg>
+    <i id="cicon1" style="right:6%;bottom:16%"></i><i id="cicon2" style="right:calc(10% + min(24vw,9.8vh));bottom:16%"></i><b>くるま</b></button>
 </main>
 
 <style>
@@ -89,7 +91,11 @@ svg{display:block;width:100%;height:100%;overflow:visible;pointer-events:none}
 .dv.on .nt{animation:rise 1.6s ease-out infinite}.dv.on .nt+.nt{animation-delay:.8s}.dv.on .sw{animation:swim 2.4s ease-in-out infinite alternate}
 @keyframes spin{to{transform:rotate(360deg)}}@keyframes hop2{to{transform:translateY(-5px)}}@keyframes rise{from{transform:translate(0,0);opacity:1}to{transform:translate(8px,-34px);opacity:0}}@keyframes swim{from{transform:translateX(-12px)}to{transform:translateX(12px) scaleX(-1)}}
 .st.on .led{fill:#ff5a3c}
-#lvs,#spd,#mlv,#plv{position:absolute;top:12px;left:68px;right:68px;display:flex;justify-content:center;gap:4px;z-index:60}
+#car{background:#f3efc6}
+#car>svg{position:absolute;left:0;right:0;top:64px;bottom:0;width:100%;height:calc(100% - 64px);touch-action:none}
+#clv .lv{width:30px;padding:0;background:none}#clv .lv i{display:block;width:16px;height:16px;margin:auto;border-radius:50%;background:#d8d29a}#clv .lv[aria-pressed=true] i{background:#4fae6b;transform:scale(1.35)}
+#tun{transform-box:fill-box;transform-origin:center}#car.idle #tun{animation:pulse 1s ease-in-out infinite alternate}@keyframes pulse{to{transform:scale(1.18)}}
+#lvs,#spd,#mlv,#plv,#clv{position:absolute;top:12px;left:68px;right:68px;display:flex;justify-content:center;gap:4px;z-index:60}
 .lv{width:48px;height:52px;border-radius:16px;font-size:22px;font-weight:900;color:#fff}
 .lv[aria-pressed=true]{background:#ffdc7c;color:var(--ink)}
 </style>
@@ -105,6 +111,9 @@ svg{display:block;width:100%;height:100%;overflow:visible;pointer-events:none}
 </section>
 <section id="plug" class="view play" hidden>
   <div id="plv" role="group" aria-label="レベル"></div><svg id="pboard" viewBox="0 0 360 600" preserveAspectRatio="xMidYMid meet"></svg><div id="cheer5" class="cheer" role="status"></div>
+</section>
+<section id="car" class="view play" hidden>
+  <div id="clv" role="group" aria-label="レベル"></div><svg id="cboard" viewBox="0 0 360 600" preserveAspectRatio="xMidYMid meet"></svg><div id="cheer6" class="cheer" role="status"></div>
 </section>
 <section id="maze" class="view play" hidden>
   <svg id="road"></svg><div id="mlv" role="group" aria-label="むずかしさ"></div><div id="cheer4" class="cheer" role="status"></div>
@@ -543,21 +552,54 @@ function winP(){pz.won=1;const big=pl>=4,m=big?'いおちゃん、すごい！':
 $('plv').onclick=e=>{const b=e.target.closest('.lv');if(!b)return;pl=+b.dataset.n;try{localStorage.setItem('asobiba-plug',pl)}catch{}note();dealP()};
 $('picon1').innerHTML=`<svg viewBox="-60 -60 120 120" class="dv on">${DEV.lamp('#ffc21f')}</svg>`;$('picon2').innerHTML=`<svg viewBox="-24 -4 48 48">${plugSvg('#fff')}</svg>`;
 
+// くるま：おしているあいだ、くるまが道を走ってガレージに入る
+const CG=$('car'),CB=$('cboard'),CCOL=['#f0524a','#4f8cf0','#ffc21f','#23a39d','#a07be0','#ff86b3','#ff9f3c','#ffffff'];
+// 道：くねくね（rows=折り返しの数）
+function road(rows){const g=Math.min(430/rows,150),yb=540-Math.max(0,430-rows*g)/2,rr=g/2,x0=Math.max(60,rr+30),x1=Math.min(300,330-rr);let d=`M${x0} ${yb+40}V${yb}`,L=x0,right=true;
+  for(let k=0;k<rows;k++){const y=yb-k*g,nx=right?x1:x0;d+=`H${nx}A${rr} ${rr} 0 0 ${right?0:1} ${nx} ${y-g}`;right=!right}
+  return d+`H${right?x1:x0}`}
+const CLV=[{d:road(1),n:6},{d:road(2),n:10},{d:road(3),n:14},{d:road(4),n:18},{d:`M180 590V470C180 400 60 420 60 340S180 260 180 330 300 420 300 300 220 180 140 200 50 120 140 80H230`,n:16},{d:road(5),n:24}];
+let cv=0,cz=null,craf,cT2,cprev=0;try{cv=(localStorage.getItem('asobiba-car')|0)%CLV.length}catch{}
+const carSvg=c=>`<rect x="-13" y="-8" width="26" height="16" rx="5" fill="${c}" stroke="${c==='#ffffff'?'#cfcfe0':'none'}"/><rect x="-1" y="-6" width="8" height="12" rx="2" fill="#d8f1ff"/><rect x="-10" y="-6" width="5" height="12" rx="2" fill="#000" opacity=".15"/><rect x="-11" y="-10" width="7" height="3" rx="1.5" fill="${K}"/><rect x="4" y="-10" width="7" height="3" rx="1.5" fill="${K}"/><rect x="-11" y="7" width="7" height="3" rx="1.5" fill="${K}"/><rect x="4" y="7" width="7" height="3" rx="1.5" fill="${K}"/>`;
+function dealCar(){clearTimeout(cT2);$('cheer6').textContent='';const L=CLV[cv];
+  $('clv').innerHTML=CLV.map((_,i)=>`<button class="lv" data-n="${i}" aria-label="レベル${i+1}" aria-pressed="${i===cv}"><i></i></button>`).join('');
+  CB.innerHTML=`<rect x="-600" y="-600" width="1560" height="1800" fill="#f3efc6"/><path id="rd0" d="${L.d}" fill="none" stroke="#8f8cae" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/><path d="${L.d}" fill="none" stroke="#6f6b8f" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/><path d="${L.d}" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="10 10" opacity=".8"/>
+  <g id="cars"></g><g id="tun"></g><g id="gar"></g>`;
+  const P=$('rd0'),len=P.getTotalLength(),a=P.getPointAtLength(0),e=P.getPointAtLength(len),e0=P.getPointAtLength(len-1),ang=Math.atan2(e.y-e0.y,e.x-e0.x)*180/Math.PI;
+  $('tun').innerHTML=`<circle cx="${a.x}" cy="${Math.min(a.y,560)}" r="30" fill="#3a3550"/><circle cx="${a.x}" cy="${Math.min(a.y,560)}" r="22" fill="#1e1a2e"/>`;
+  $('gar').innerHTML=`<g transform="translate(${e.x} ${e.y}) rotate(${ang})"><rect x="-6" y="-30" width="56" height="60" rx="12" fill="#4fae6b"/><rect x="2" y="-20" width="40" height="40" rx="6" fill="#2b7a47"/></g><text id="gnum" x="${e.x}" y="${e.y+6}" text-anchor="middle" font-size="22" font-weight="900" fill="#fff" transform="translate(${Math.cos(ang*Math.PI/180)*22} ${Math.sin(ang*Math.PI/180)*22})">0</text>`;
+  cz={P,len,n:L.n,cars:[],sent:0,done:0,v:0,hold:false,won:false};CG.classList.add('idle');drawCar()}
+function drawCar(){if(!cz)return;$('cars').innerHTML=cz.cars.map(c=>{const p=cz.P.getPointAtLength(c.s),q=cz.P.getPointAtLength(Math.min(cz.len,c.s+2)),a=Math.atan2(q.y-p.y,q.x-p.x)*180/Math.PI;return`<g transform="translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) rotate(${a.toFixed(1)})">${carSvg(c.c)}</g>`}).join('');$('gnum').textContent=cz.done}
+function stepCar(t){const dt=Math.min(.05,(t-cprev)/1000);cprev=t;craf=requestAnimationFrame(stepCar);if(!cz||cz.won)return;
+  const top=230*(RM?.6:1);cz.v=cz.hold?Math.min(top,cz.v+top*dt*3):Math.max(0,cz.v-top*dt*4);if(!cz.v)return;
+  const gap=32;let lead=Infinity;
+  if(cz.hold&&cz.sent<cz.n&&(!cz.cars.length||cz.cars[cz.cars.length-1].s>gap)){cz.cars.push({s:0,c:CCOL[cz.sent%CCOL.length]});cz.sent++;tone([150,110],.08,{type:'triangle',v:.2})}
+  for(const c of cz.cars){c.s=Math.min(c.s+cz.v*dt,lead-gap);lead=c.s}
+  while(cz.cars.length&&cz.cars[0].s>=cz.len-6){cz.cars.shift();pon(cz.done%8,.3);cz.done++;const e=cz.P.getPointAtLength(cz.len),m=CB.getScreenCTM(),p=new DOMPoint(e.x,e.y).matrixTransform(m);if(cz.done%4===0)burst(CG,p.x,p.y,['#ffe27a','#fff','#4fae6b'],6)}
+  drawCar();if(cz.done>=cz.n)winCar()}
+function winCar(){cz.won=true;cz.hold=false;const big=cv>=3,m=big?'いおちゃん、すごい！':pick(['ぜんぶ はいったね！','できたね！','やったね！']),c=$('cheer6');
+  setTimeout(()=>{c.textContent=m;anim(c,[{scale:.3},{scale:1.15,offset:.6},{scale:1}],{duration:500});fanfare(big);const{W,H}=dim();for(let i=0;i<8;i++)setTimeout(()=>scene==='car'&&burst(CG,rnd(.1,.9)*W,rnd(.15,.7)*H,[...PET,'#7cc4ee','#ffc21f'],12),i*220)},500);
+  cT2=setTimeout(()=>{cv=(cv+1)%CLV.length;try{localStorage.setItem('asobiba-car',cv)}catch{}dealCar()},4800)}
+at(CG,(x,y,e)=>{if(!cz||cz.won)return;cz.hold=true;CG.classList.remove('idle');try{CG.setPointerCapture(e.pointerId)}catch{}});
+for(const n of['pointerup','pointercancel'])CG.addEventListener(n,()=>{if(cz)cz.hold=false});
+$('clv').onclick=e=>{const b=e.target.closest('.lv');if(!b)return;cv=+b.dataset.n;try{localStorage.setItem('asobiba-car',cv)}catch{}note();dealCar()};
+$('cicon1').innerHTML=`<svg viewBox="-16 -16 32 32" style="rotate:-20deg">${carSvg('#ffc21f')}</svg>`;$('cicon2').innerHTML=`<svg viewBox="-16 -16 32 32" style="rotate:-20deg">${carSvg('#f0524a')}</svg>`;
+
 // 画面の切りかえ
 let scene='home',raf,prev;
 function loop(t){stepC(t,Math.min(.05,(t-prev)/1000));prev=t;raf=requestAnimationFrame(loop)}
-function show(n){scene=n;clearTimeout(nextT);clearTimeout(jT);clearTimeout(cT);clearTimeout(mT);clearTimeout(pT);cancelAnimationFrame(raf);
-  for(const v of['home','catch','puzzle','jig','maze','plug'])$(v).hidden=v!==n;$('back').hidden=n==='home';
-  if(n==='puzzle'){round%=PAGES.length;deal()}if(n==='jig')dealJ();if(n==='maze')dealM();if(n==='plug')dealP();if(n==='catch'){dealC();prev=performance.now();raf=requestAnimationFrame(loop)}
+function show(n){scene=n;clearTimeout(nextT);clearTimeout(jT);clearTimeout(cT);clearTimeout(mT);clearTimeout(pT);clearTimeout(cT2);cancelAnimationFrame(craf);cancelAnimationFrame(raf);
+  for(const v of['home','catch','puzzle','jig','maze','plug','car'])$(v).hidden=v!==n;$('back').hidden=n==='home';
+  if(n==='puzzle'){round%=PAGES.length;deal()}if(n==='jig')dealJ();if(n==='maze')dealM();if(n==='plug')dealP();if(n==='car'){dealCar();cprev=performance.now();craf=requestAnimationFrame(stepCar)}if(n==='catch'){dealC();prev=performance.now();raf=requestAnimationFrame(loop)}
   }
-for(const n of['catch','puzzle','jig','maze','plug'])$('go-'+n).onclick=()=>{({catch:()=>splash(),puzzle:SND.cat,jig:()=>{snap();note()},maze:note,plug:()=>{snap();pon(4,.3,.08)}})[n]();show(n)};
+for(const n of['catch','puzzle','jig','maze','plug','car'])$('go-'+n).onclick=()=>{({catch:()=>splash(),puzzle:SND.cat,jig:()=>{snap();note()},maze:note,plug:()=>{snap();pon(4,.3,.08)},car:()=>tone([150,110],.12,{type:'triangle',v:.3})})[n]();show(n)};
 $('back').onclick=()=>{note();show('home')};
 addEventListener('resize',()=>{layP();layJ()});
 addEventListener('resize',layC);
 for(const n of['contextmenu','gesturestart','dblclick'])addEventListener(n,e=>e.preventDefault());
 document.addEventListener('touchmove',e=>e.preventDefault(),{passive:false});
 const hot=self.claude?.hot;hot?.snapshot?.(()=>({scene,round,jp,mt}));
-const start=d=>{if(d?.round)round=d.round%PAGES.length;jp=(d?.jp|0)%PICS.length;mt=d?.mt|0;if(['catch','puzzle','jig','maze','plug'].includes(d?.scene))show(d.scene)};
+const start=d=>{if(d?.round)round=d.round%PAGES.length;jp=(d?.jp|0)%PICS.length;mt=d?.mt|0;if(['catch','puzzle','jig','maze','plug','car'].includes(d?.scene))show(d.scene)};
 hot?.ready?hot.ready(start):start(hot?.data);
 }
 </script>
